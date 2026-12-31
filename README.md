@@ -95,7 +95,7 @@ More projects: [browse all repositories](https://github.com/matthieugraziani?tab
 ## Technical toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python, pytorch,tensorflow,opencv,sklearn,fastapi,flask" alt="AI and Python technologies">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,fastapi,flask" alt="AI and Python technologies">
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,docker,githubactions,linux,git" alt="Data and engineering technologies">
